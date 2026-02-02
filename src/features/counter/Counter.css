@@ -1,0 +1,48 @@
+.counter-wrap {
+    max-width: 320px;
+    margin: 80px auto;
+    padding: 24px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    text-align: center;
+  }
+  
+  .counter-wrap h2 {
+    margin-bottom: 16px;
+    font-size: 1.4rem;
+  }
+  
+  .counter-value {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 12px 0 20px;
+  }
+  
+  .counter-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+  }
+  
+  .btn {
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background: #f3f4f6;
+    transition: background 0.15s ease, transform 0.05s ease;
+  }
+  
+  .btn:hover {
+    background: #e5e7eb;
+    transform: translateY(-1px);
+  }
+  
+  .btn-reset {
+    width: auto;
+    padding: 0 12px;
+  }
+  
